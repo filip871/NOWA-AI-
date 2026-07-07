@@ -1,0 +1,6 @@
+{
+  "name": "NOWA AI",
+  "description": "Inteligentny asystent do czatowania w czasie rzeczywistym, zasilany przez sztuczną inteligencję Google Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
